@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Help the Magic Wizard frog!</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header id="topbar">
+    <h1>
+      help save the magic wizard frog!
+    </h1>
+  </header>
+
+  <!-- START SCREEN -->
+  <section id="screen-start" class="screen active">
+    <h2>AHH hello there human!</h2>
+    <p>solve my riddles three and ill give thee my life savings </p>
+    <p>if you really want</p>
+
+    <!-- -----Start Screen Image -->
+    <img src="frog_defualt_wizard_ARG.gif" width="300" alt="START_IMAGE">
+    <p></p>
+    <button id="btnStartGame">Start Game</button>
+  </section>
+
+  <!-- MENU SCREEN -->
+  <section id="screen-menu" class="screen">
+    <h2>Riddle Menu</h2>
+    <p>Select a riddle. Solve all riddles to unlock the Final riddle.</p>
+
+    <div id="menuGrid" class="menuGrid"></div>
+
+    <button id="btnFinalLock" class="menuBtn" disabled>
+      Final Riddle
+      <span class="status" id="statusFinal">🔒 Locked</span>
+    </button>
+
+    <button id="btnQuit" class="danger">QUIT</button>
+  </section>
+
+  <!-- RIDDLE SCREEN (re-used for every riddle) -->
+  <section id="screen-puzzle" class="screen">
+    <h2 id="pTitle">Riddle</h2>
+    <p id="pStory"></p>
+
+    <div class="riddleBox">
+      <p id="pQuestion"></p>
+      <img id="pImage" src="" alt="RIDDLE_IMAGE" width="300" style="display:none;">
+      <label for="pAnswer"><b>Your Answer:</b></label><br />
+      <input id="pAnswer" type="text" placeholder="Type your answer..." />
+      <button id="btnCheckAnswer">Check</button>
+      <p class="msg" id="pMsg"></p>
+    </div>
+
+    <button id="btnBackToMenu" class="secondary">⬅ Back to Menu</button>
+  </section>
+
+  <!-- FINAL LOCK SCREEN -->
+  <section id="screen-final" class="screen">
+    <h2>Your Last words</h2>
+    <p>uh oh turns out wizard frog is actually Tiddalik from ancient australian mythology 
+      and was turning you into water-ie soup!
+    </p>
+    
+    <img src="frog_evil.gif" width="300" alt="FINAL_LOCK_IMAGE">
+
+    <div class="riddleBox">
+      <label for="finalInput"><b>Last words:</b></label><br />
+      <input id="finalInput" type="text" placeholder="Example: I love you mom" />
+      <button id="btnFinalCheck">Enter</button>
+      <button id="btnOpenDino" class="secondary">Try to escape wizard frog</button>
+      <p class="msg" id="finalMsg"></p>
+    </div>
+
+    <button id="btnFinalBack" class="secondary">⬅ Back to Menu</button>
+  </section>
+
+  <!-- SUCCESS -->
+  <section id="screen-success" class="screen">
+    <h2>✅ Escape Successful</h2>
+    <p>You solved the final lock and escaped!</p>
+    <button id="btnPlayAgain">Play Again</button>
+  </section>
+
+  <script src="game.js" ></script>
+  </body>
+    </html>
